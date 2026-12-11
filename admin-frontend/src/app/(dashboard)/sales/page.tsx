@@ -101,7 +101,7 @@ export default function SalesPage() {
         setIsOpen(open);
         if (open) {
           const genUUID = () => (typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : '11111111-1111-1111-1111-' + Math.random().toString().slice(2, 14));
-          const genCode = 'NIKLO-' + Math.random().toString(36).substring(2, 7).toUpperCase();
+          const genCode = 'YOCAR-' + Math.random().toString(36).substring(2, 7).toUpperCase();
           setFormData({
             sales_executive_id: genUUID(),
             referral_code: genCode,
@@ -121,7 +121,7 @@ export default function SalesPage() {
                 required
                 value={formData.referral_code}
                 onChange={e => setFormData({ ...formData, referral_code: e.target.value.toUpperCase() })}
-                placeholder="e.g. NIKLO-SUMMER"
+                placeholder="e.g. YOCAR-SUMMER"
               />
               <p className="text-[11px] text-muted-foreground">Unique promotional code entered by customers during checkout.</p>
             </div>
