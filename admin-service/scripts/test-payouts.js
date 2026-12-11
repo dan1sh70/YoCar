@@ -66,7 +66,7 @@ async function run() {
 
   // 1. Login as Super Admin
   const adminLogin = await post('http://localhost:3008/api/v1/admin/auth/login', {
-    email: 'admin@niklo.com',
+    email: 'admin@YOCAR.com',
     password: 'Admin@123!'
   });
   const adminToken = adminLogin.data?.access_token || adminLogin.data?.token;
@@ -78,7 +78,7 @@ async function run() {
 
   // 3. Login as Bus Vendor
   const busLogin = await post('http://localhost:3008/api/v1/admin/auth/login', {
-    email: 'busvendor@niklo.com',
+    email: 'busvendor@YOCAR.com',
     password: 'Vendor@123!'
   });
   const busToken = busLogin.data?.access_token || busLogin.data?.token;
