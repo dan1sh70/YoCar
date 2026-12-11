@@ -1,6 +1,6 @@
-# Niklo Hotel Service — Production Readiness & Architecture Specification (v0.4)
+# YOCAR Hotel Service — Production Readiness & Architecture Specification (v0.4)
 **Target Service:** `hotel-service` (NestJS / TypeORM / PostgreSQL)  
-**Client Apps:** `niklo-travel-booking-app` (User App) & `niklo-partner` (Partner Portal)  
+**Client Apps:** `YOCAR-travel-booking-app` (User App) & `YOCAR-partner` (Partner Portal)  
 **Date:** September 2026  
 **Document Status:** Ready for Backend Implementation  
 
