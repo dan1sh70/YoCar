@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const path = 'Niklo_Booking_Service.postman_collection.json';
+const path = 'YOCAR_Booking_Service.postman_collection.json';
 const data = JSON.parse(fs.readFileSync(path, 'utf8'));
 
 function updateRequest(name, method, newBody) {
