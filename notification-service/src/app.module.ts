@@ -14,7 +14,7 @@ async function ensureDatabaseExists() {
   const targetPassword = process.env.DB_PASSWORD || 'postgres';
   const targetDb = process.env.DB_NAME || 'notification_db';
   const superuser = 'postgres';
-  const superuserPassword = process.env.SUPERUSER_PASSWORD || 'niklo_postgres_password';
+  const superuserPassword = process.env.SUPERUSER_PASSWORD || 'YOCAR_postgres_password';
 
   const client = new Client({
     host,
