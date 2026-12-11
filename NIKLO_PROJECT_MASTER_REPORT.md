@@ -1,7 +1,7 @@
-# 🚀 Niklo Platform — Comprehensive In-Depth Architecture & Complete API Specification Report
+# 🚀 YOCAR Platform — Comprehensive In-Depth Architecture & Complete API Specification Report
 
 > **Document Type:** Production Architecture, System Design & Master API Reference  
-> **Platform Version:** Niklo Cloud v1.0.0 (Enterprise Multi-Modal Travel & Logistics Ecosystem)  
+> **Platform Version:** YOCAR Cloud v1.0.0 (Enterprise Multi-Modal Travel & Logistics Ecosystem)  
 > **Environment Baseline:** Node.js 20+ LTS, NestJS 11, TypeORM, PostgreSQL 15, Redis 7, RazorpayX, Socket.io, Docker Compose, Nginx Gateway  
 > **Target Audience:** Engineering Leads, Backend Architects, Mobile Engineers (Flutter/React Native), Frontend Engineers, DevOps & Infrastructure Leads  
 > **Date:** October 2026  
@@ -40,7 +40,7 @@
 
 ## 1. Executive Summary & Architectural Paradigm
 
-**Niklo** is an enterprise-grade multi-modal mobility and experiential travel platform designed for seamless travel across urban and intercity ecosystems. Niklo aggregates five fundamental travel verticals into a single unified customer booking session:
+**YOCAR** is an enterprise-grade multi-modal mobility and experiential travel platform designed for seamless travel across urban and intercity ecosystems. YOCAR aggregates five fundamental travel verticals into a single unified customer booking session:
 
 1. **Intra-city Ride Hailing**: On-demand cabs, bike taxis, auto-rickshaws, and rentals with real-time driver dispatching, GPS telemetry, and OTP trip handshakes.
 2. **Intercity Bus Transit**: Scheduled seat reservation across fleets with interactive deck layouts, dynamic pricing, and station stops.
@@ -170,7 +170,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.1 Auth Service (`auth-service`)
 - **Port:** `3001`
-- **Internal Database:** `niklo_auth`
+- **Internal Database:** `YOCAR_auth`
 - **Responsibilities:** Phone OTP generation/verification, Google/Apple social OAuth, JWT token refresh, blacklist revocation.
 
 #### API Endpoints:
@@ -186,7 +186,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.2 User Service (`user-service`)
 - **Port:** `3002`
-- **Internal Database:** `niklo_user`
+- **Internal Database:** `YOCAR_user`
 - **Responsibilities:** User profiles, avatar uploads, emergency contacts (SOS), address book, wishlist, referral program.
 
 #### API Endpoints:
@@ -207,7 +207,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.3 Bus Transit Service (`bus-service`)
 - **Port:** `3003`
-- **Internal Database:** `niklo_bus`
+- **Internal Database:** `YOCAR_bus`
 - **Responsibilities:** Fleet tracking, bus operators, routes, schedules, seat deck maps, seat holding/locking.
 
 #### API Endpoints:
@@ -236,7 +236,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.4 Hotel & Homestay Service (`hotel-service`)
 - **Port:** `3004`
-- **Internal Database:** `niklo_hotel`
+- **Internal Database:** `YOCAR_hotel`
 - **Responsibilities:** Hotel discovery, standard & hourly stay booking, room categories, amenity filters, partner management.
 
 #### API Endpoints:
@@ -265,7 +265,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.5 Ride & Cab Service (`ride-service`)
 - **Port:** `3005`
-- **Internal Database:** `niklo_ride`
+- **Internal Database:** `YOCAR_ride`
 - **Responsibilities:** Real-time cab booking, fare estimation, dispatch orchestration, live WebSockets, SOS safety alerts.
 
 #### API Endpoints:
@@ -281,7 +281,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.6 Driver Service (`driver-service`)
 - **Port:** `3011`
-- **Internal Database:** `niklo_driver`
+- **Internal Database:** `YOCAR_driver`
 - **Responsibilities:** Driver onboarding, DL/RC/Aadhaar verification, real-time duty status, earnings, RazorpayX payouts.
 
 #### API Endpoints:
@@ -299,7 +299,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.7 Tour Package Service (`package-service`)
 - **Port:** `3012`
-- **Internal Database:** `niklo_package`
+- **Internal Database:** `YOCAR_package`
 - **Responsibilities:** Curated holiday packages, multi-day itineraries, group tours, partner onboarding, and commission tracking.
 
 #### Public API Endpoints:
@@ -325,7 +325,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.8 Adventure Sports & Activities Service (`adventure-service`)
 - **Port:** `3013`
-- **Internal Database:** `niklo_adventure`
+- **Internal Database:** `YOCAR_adventure`
 - **Responsibilities:** Extreme sports discovery, safety waivers, time slot capacity management, instructor assignments, partner wallets.
 
 #### Public Endpoints:
@@ -365,7 +365,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 | `POST` | `/api/v1/bookings/create` | JWT | Creates a master order in `PENDING` state and holds upstream inventory. | Booking creation DTO |
 | `POST` | `/api/v1/bookings/confirm-payment` | JWT | Finalizes order upon Razorpay payment capture and calls upstream sync. | `{"booking_id": "...", "payment_id": "..."}` |
 | `POST` | `/api/v1/bookings/:id/cancel` | JWT | Initiates refund evaluation and calls upstream seat/room cancellation hooks. | `{"reason": "Plan changed"}` |
-| `POST` | `/api/v1/bookings/offers/apply` | JWT | Validates and applies promotional coupon code to calculate discount. | `{"code": "NIKLOFIRST", "amount": 1000}` |
+| `POST` | `/api/v1/bookings/offers/apply` | JWT | Validates and applies promotional coupon code to calculate discount. | `{"code": "YOCARFIRST", "amount": 1000}` |
 
 ---
 
@@ -388,7 +388,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.11 Payment & Wallet Service (`payment-service`)
 - **Port:** `3007`
-- **Internal Database:** `niklo_payment`
+- **Internal Database:** `YOCAR_payment`
 - **Responsibilities:** Razorpay Order creation, signature verification, in-app digital wallet top-up, refunds, automated Webhooks.
 
 #### API Endpoints:
@@ -405,7 +405,7 @@ Internal inter-microservice communication (e.g., `booking-service` notifying `ad
 
 ### 4.12 Notification & Communications Service (`notification-service`)
 - **Port:** `3009`
-- **Internal Database:** `niklo_notification`
+- **Internal Database:** `YOCAR_notification`
 - **Responsibilities:** Firebase Cloud Messaging (FCM) push notifications, transactional SMS (MSG91/Twilio), email confirmations.
 
 #### API Endpoints:
@@ -452,15 +452,15 @@ The platform utilizes a hybrid architecture: dedicated PostgreSQL logical databa
 ┌────────────────────────────────────────────────────────────────────────┐
 │                        PostgreSQL Instance (5432)                      │
 ├─────────────────┬──────────────────┬─────────────────┬─────────────────┤
-│   niklo_auth    │    niklo_user    │    niklo_bus    │   niklo_hotel   │
+│   YOCAR_auth    │    YOCAR_user    │    YOCAR_bus    │   YOCAR_hotel   │
 │  (Users, Tokens)│(Profiles, Wish)  │(Buses, Schedules│ (Hotels, Rooms, │
 │                 │                  │   & Operators)  │    Bookings)    │
 ├─────────────────┼──────────────────┼─────────────────┼─────────────────┤
-│   niklo_ride    │   niklo_driver   │  niklo_package  │ niklo_adventure │
+│   YOCAR_ride    │   YOCAR_driver   │  YOCAR_package  │ YOCAR_adventure │
 │(Rides, Telemetry│(Drivers, Vehicles│(Tours, Packages │(Sports, Slots,  │
 │    & Geofence)  │    & Earnings)   │   & Partners)   │    Wallets)     │
 ├─────────────────┼──────────────────┼─────────────────┼─────────────────┤
-│  niklo_payment  │niklo_notification│    postgres     │                 │
+│  YOCAR_payment  │YOCAR_notification│    postgres     │                 │
 │(Transactions,   │(FCM Tokens, Logs,│ (Central Orders │                 │
 │ Wallets, Orders)│   Preferences)   │ & Admin Tables) │                 │
 └─────────────────┴──────────────────┴─────────────────┴─────────────────┘
@@ -498,7 +498,7 @@ $$\text{SEARCHING} \longrightarrow \text{ACCEPTED} \longrightarrow \text{ARRIVED
 ## 7. Deployment, Infrastructure & Operations Guide
 
 ### 7.1 Docker Compose Deployment
-The entire stack is configured in [docker-compose.yaml](file:///d:/Digontom/niklo/docker-compose.yaml).
+The entire stack is configured in [docker-compose.yaml](file:///d:/Digontom/YOCAR/docker-compose.yaml).
 
 ```bash
 # 1. Pull latest verified container images
@@ -514,18 +514,18 @@ docker compose ps
 ### 7.2 Service Port Reference Matrix
 | Service Name | Internal Container Port | Gateway URL Endpoint | Database Name |
 |---|:---:|---|---|
-| `auth-service` | `3001` | `/api/v1/auth` | `niklo_auth` |
-| `user-service` | `3002` | `/api/v1/user` | `niklo_user` |
-| `bus-service` | `3003` | `/api/v1/bus` | `niklo_bus` |
-| `hotel-service` | `3004` | `/api/v1/hotels` | `niklo_hotel` |
-| `ride-service` | `3005` | `/api/v1/ride` | `niklo_ride` |
-| `driver-service` | `3011` | `/api/v1/driver` | `niklo_driver` |
-| `package-service` | `3012` | `/api/v1/packages` | `niklo_package` |
-| `adventure-service` | `3013` | `/api/v1/adventures` | `niklo_adventure` |
+| `auth-service` | `3001` | `/api/v1/auth` | `YOCAR_auth` |
+| `user-service` | `3002` | `/api/v1/user` | `YOCAR_user` |
+| `bus-service` | `3003` | `/api/v1/bus` | `YOCAR_bus` |
+| `hotel-service` | `3004` | `/api/v1/hotels` | `YOCAR_hotel` |
+| `ride-service` | `3005` | `/api/v1/ride` | `YOCAR_ride` |
+| `driver-service` | `3011` | `/api/v1/driver` | `YOCAR_driver` |
+| `package-service` | `3012` | `/api/v1/packages` | `YOCAR_package` |
+| `adventure-service` | `3013` | `/api/v1/adventures` | `YOCAR_adventure` |
 | `booking-service` | `3014` | `/api/v1/bookings` | `postgres` |
 | `ai-planner-service`| `3015` | `/api/v1/ai-planner`| `postgres` |
-| `payment-service` | `3007` | `/api/v1/payment` | `niklo_payment` |
-| `notification-serv`| `3009` | `/api/v1/notify` | `niklo_notification` |
+| `payment-service` | `3007` | `/api/v1/payment` | `YOCAR_payment` |
+| `notification-serv`| `3009` | `/api/v1/notify` | `YOCAR_notification` |
 | `admin-service` | `3008` | `/api/v1/admin` | `postgres` |
 | `admin-frontend` | `3000` | `/` | — |
 | `postgres-db` | `5432` | — | Multiple schemas |
@@ -533,4 +533,4 @@ docker compose ps
 
 ---
 
-*Report prepared and validated for Niklo Enterprise Platform Architecture.*
+*Report prepared and validated for YOCAR Enterprise Platform Architecture.*
