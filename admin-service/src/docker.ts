@@ -120,7 +120,7 @@ export async function listContainers(): Promise<ContainerInfo[]> {
   // Add Redis
   mockContainers.push({
     id: 'mock-redis',
-    name: 'niklo-redis',
+    name: 'YOCAR-redis',
     service: 'redis',
     status: 'Running (Mock)',
     state: 'running',
@@ -144,11 +144,11 @@ export async function listContainers(): Promise<ContainerInfo[]> {
 
     mockContainers.push({
       id: `mock-${name}`,
-      name: `niklo-${name}`,
+      name: `YOCAR-${name}`,
       service: name,
       status: isUp ? 'Running' : 'Stopped',
       state: isUp ? 'running' : 'exited',
-      image: `niklo-${name}:latest`,
+      image: `YOCAR-${name}:latest`,
       ports: s.port ? `${s.port}/tcp` : '',
       cpu: isUp ? parseFloat((Math.random() * 2 + 0.1).toFixed(2)) : 0,
       memory: isUp ? Math.floor(Math.random() * 50 + 70) : 0,
