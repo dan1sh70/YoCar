@@ -30,16 +30,16 @@ async function bootstrap() {
   });
 
   // Seed initial Super Admin
-  const existingAdmin = await adminsService.findByEmail('admin@niklo.com');
+  const existingAdmin = await adminsService.findByEmail('admin@YOCAR.com');
   if (!existingAdmin) {
     const password_hash = await bcrypt.hash('Admin@123!', 10);
     await adminsService.createAdmin({
-      email: 'admin@niklo.com',
+      email: 'admin@YOCAR.com',
       name: 'Super Admin',
       password_hash,
       role_id: superAdminRole.id,
     });
-    console.log('Created default Super Admin (admin@niklo.com / Admin@123!)');
+    console.log('Created default Super Admin (admin@YOCAR.com / Admin@123!)');
   } else {
     console.log('Super Admin already exists');
   }
