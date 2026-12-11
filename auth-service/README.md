@@ -1,6 +1,6 @@
-# Niklo Auth Microservice
+# YOCAR Auth Microservice
 
-This is the Authentication Microservice for the Niklo Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
+This is the Authentication Microservice for the YOCAR Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
 
 ## Prerequisites
 
@@ -21,7 +21,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
-DB_NAME=niklo_auth
+DB_NAME=YOCAR_auth
 
 # Redis configuration
 REDIS_HOST=localhost
@@ -141,7 +141,7 @@ Invalidates the current session token in Redis.
   ```
 
 ## Postman Collection
-A Postman collection is included in the project root: `Niklo_Auth_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
+A Postman collection is included in the project root: `YOCAR_Auth_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
 
 ## Tech Stack
 - NestJS (TypeScript)
