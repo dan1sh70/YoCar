@@ -76,7 +76,7 @@ export default function GenericBookingsView({ forcedType }: { forcedType?: strin
             {forcedType ? `${forcedType.toUpperCase()} Bookings` : 'Universal Bookings Central'}
           </h1>
           <p className="text-sm text-slate-500 mt-1">
-            Real-time multi-modal reservation records across all Niklo consumer verticals.
+            Real-time multi-modal reservation records across all YOCAR consumer verticals.
           </p>
         </div>
       </div>
@@ -172,7 +172,7 @@ export default function GenericBookingsView({ forcedType }: { forcedType?: strin
                 >
                   <td className="py-3.5 px-4 font-mono font-bold text-blue-600 hover:underline">{b.id}</td>
                   <td className="py-3.5 px-4">
-                    <div className="font-bold text-slate-800">{b.service_title || 'Niklo Booking'}</div>
+                    <div className="font-bold text-slate-800">{b.service_title || 'YOCAR Booking'}</div>
                     <span className="text-[10px] text-slate-400 uppercase font-semibold">{b.type || 'Standard'}</span>
                   </td>
                   <td className="py-3.5 px-4">
