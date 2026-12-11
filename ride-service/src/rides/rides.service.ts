@@ -349,12 +349,12 @@ export class RidesService {
 
   private _vehicleImageUrl(rideType: string): string {
     const map: Record<string, string> = {
-      MINI:       'https://cdn.nikloapp.com/vehicles/mini.png',
-      SEDAN:      'https://cdn.nikloapp.com/vehicles/sedan.png',
-      SUV:        'https://cdn.nikloapp.com/vehicles/suv.png',
-      PREMIUM:    'https://cdn.nikloapp.com/vehicles/premium.png',
-      OUTSTATION: 'https://cdn.nikloapp.com/vehicles/suv.png',
-      HOURLY:     'https://cdn.nikloapp.com/vehicles/sedan.png',
+      MINI:       'https://cdn.YOCARapp.com/vehicles/mini.png',
+      SEDAN:      'https://cdn.YOCARapp.com/vehicles/sedan.png',
+      SUV:        'https://cdn.YOCARapp.com/vehicles/suv.png',
+      PREMIUM:    'https://cdn.YOCARapp.com/vehicles/premium.png',
+      OUTSTATION: 'https://cdn.YOCARapp.com/vehicles/suv.png',
+      HOURLY:     'https://cdn.YOCARapp.com/vehicles/sedan.png',
     };
     return map[rideType?.toUpperCase()] || map['SEDAN'];
   }
@@ -869,7 +869,7 @@ export class RidesService {
           rideId,
           userId,
           driverId: ride.driver_id,
-          trackingUrl: `https://niklotravel.com/track/${rideId}`,
+          trackingUrl: `https://YOCARtravel.com/track/${rideId}`,
           coordinates: { lat, lng },
         },
         { timeout: 3000 },
