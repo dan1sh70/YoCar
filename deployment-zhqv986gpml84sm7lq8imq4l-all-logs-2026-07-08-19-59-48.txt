@@ -1,11 +1,11 @@
 2026-Jul-08 19:48:05.465207 Docker 29.4.1 with BuildKit and Buildx detected on deployment server (localhost).
-2026-Jul-08 19:48:05.495210 Starting deployment of niklo:main-w52k3vwspxu572klvdfb5q2k to localhost.
+2026-Jul-08 19:48:05.495210 Starting deployment of YOCAR:main-w52k3vwspxu572klvdfb5q2k to localhost.
 2026-Jul-08 19:48:05.660273 Preparing container with helper image: ghcr.io/coollabsio/coolify-helper:1.0.13
 2026-Jul-08 19:48:05.767633 [DEBUG] [CMD]: docker stop -t 30 zhqv986gpml84sm7lq8imq4l
 2026-Jul-08 19:48:05.767633 [DEBUG] Error response from daemon: No such container: zhqv986gpml84sm7lq8imq4l
 2026-Jul-08 19:48:06.401385 [DEBUG] [CMD]: docker run -d --network 'coolify' --name zhqv986gpml84sm7lq8imq4l  --rm -v /var/run/docker.sock:/var/run/docker.sock ghcr.io/coollabsio/coolify-helper:1.0.13
 2026-Jul-08 19:48:06.401385 [DEBUG] 7e46abdef907653177b5016511684e24a48480b4f712019a869e5a4d872ab090
-2026-Jul-08 19:48:07.930037 [DEBUG] [CMD]: docker exec zhqv986gpml84sm7lq8imq4l bash -c 'GIT_SSH_COMMAND="ssh -o ConnectTimeout=30 -p 22 -o Port=22 -o LogLevel=ERROR -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" git ls-remote https://github.com/dan1sh70/niklo refs/heads/main'
+2026-Jul-08 19:48:07.930037 [DEBUG] [CMD]: docker exec zhqv986gpml84sm7lq8imq4l bash -c 'GIT_SSH_COMMAND="ssh -o ConnectTimeout=30 -p 22 -o Port=22 -o LogLevel=ERROR -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" git ls-remote https://github.com/dan1sh70/YOCAR refs/heads/main'
 2026-Jul-08 19:<REDACTED>@\(.*\):#https://\1/#g" '\''/artifacts/zhqv986gpml84sm7lq8imq4l'\''/.gitmodules || true && git submodule sync && GIT_SSH_COMMAND="ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" git submodule update --init --recursive --depth=1; fi && cd '\''/artifacts/zhqv986gpml84sm7lq8imq4l'\'' && GIT_SSH_COMMAND="ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" git lfs pull'
 2026-Jul-08 19:<REDACTED>@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
 2026-Jul-08 19:48:27.579790 [DEBUG] #21 resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293
