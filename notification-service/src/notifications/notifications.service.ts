@@ -28,7 +28,7 @@ export class NotificationsService implements OnApplicationBootstrap {
           title: 'Booking Confirmed! 🎉',
           message: 'Your bus ticket to Siliguri (NIK-BUS-88210) has been confirmed.',
           category: 'BOOKING',
-          deep_link: 'niklo://bookings/bkg_771029',
+          deep_link: 'YOCAR://bookings/bkg_771029',
           is_read: false,
         },
         {
@@ -37,7 +37,7 @@ export class NotificationsService implements OnApplicationBootstrap {
           title: 'Upcoming Ride',
           message: 'Your cab to the airport arrives in 30 minutes. Driver: Raj Kumar.',
           category: 'RIDE_UPDATE',
-          deep_link: 'niklo://rides/ride_5521',
+          deep_link: 'YOCAR://rides/ride_5521',
           is_read: true,
         },
         {
@@ -46,7 +46,7 @@ export class NotificationsService implements OnApplicationBootstrap {
           title: 'Exclusive Offer!',
           message: 'Get 20% off on your next hotel booking in Manali.',
           category: 'OFFER',
-          deep_link: 'niklo://offers/off_sum20',
+          deep_link: 'YOCAR://offers/off_sum20',
           is_read: false,
         }
       ] as any[]);
