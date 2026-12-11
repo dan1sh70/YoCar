@@ -1,4 +1,4 @@
-# Niklo Monorepo Deployment
+# YOCAR Monorepo Deployment
 
 This repository contains three NestJS services:
 
@@ -33,11 +33,11 @@ docker compose up --build
 
 ## Git Push
 
-The repo is currently configured with a different `origin` remote. To push this code to `https://github.com/dan1sh70/niklo.git`, run:
+The repo is currently configured with a different `origin` remote. To push this code to `https://github.com/dan1sh70/YOCAR.git`, run:
 
 ```bash
-git remote add niklo https://github.com/dan1sh70/niklo.git
-git push niklo <your-branch-name>
+git remote add YOCAR https://github.com/dan1sh70/YOCAR.git
+git push YOCAR <your-branch-name>
 ```
 
 If you want to replace the existing `origin`, remove it first and add the new one.
