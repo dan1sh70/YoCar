@@ -16,7 +16,7 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Niklo Admin Panel",
+  title: "YOCAR Admin Panel",
   description: "Manage vendors, subscriptions, payouts, SEO, and sales.",
 };
 
