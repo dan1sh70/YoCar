@@ -48,7 +48,7 @@ export default function LoginPage() {
     <div className="flex h-screen w-full items-center justify-center bg-muted/40">
       <Card className="w-full max-w-sm">
         <CardHeader className="space-y-1">
-          <CardTitle className="text-2xl font-bold">Niklo Admin</CardTitle>
+          <CardTitle className="text-2xl font-bold">YOCAR Admin</CardTitle>
           <CardDescription>Enter your email and password to login</CardDescription>
         </CardHeader>
         <form onSubmit={handleSubmit}>
@@ -88,7 +88,7 @@ export default function LoginPage() {
                 <button
                   type="button"
                   onClick={() => {
-                    setEmail('admin@niklo.com');
+                    setEmail('admin@YOCAR.com');
                     setPassword('Admin@123!');
                   }}
                   className="px-2 py-1.5 text-[11px] font-bold rounded-lg bg-blue-50 text-blue-600 hover:bg-blue-100 transition-colors"
@@ -98,7 +98,7 @@ export default function LoginPage() {
                 <button
                   type="button"
                   onClick={() => {
-                    setEmail('busvendor@niklo.com');
+                    setEmail('busvendor@YOCAR.com');
                     setPassword('Vendor@123!');
                   }}
                   className="px-2 py-1.5 text-[11px] font-bold rounded-lg bg-emerald-50 text-emerald-600 hover:bg-emerald-100 transition-colors"
@@ -108,7 +108,7 @@ export default function LoginPage() {
                 <button
                   type="button"
                   onClick={() => {
-                    setEmail('hotelmanager@niklo.com');
+                    setEmail('hotelmanager@YOCAR.com');
                     setPassword('Vendor@123!');
                   }}
                   className="px-2 py-1.5 text-[11px] font-bold rounded-lg bg-purple-50 text-purple-600 hover:bg-purple-100 transition-colors"
