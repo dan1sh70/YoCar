@@ -2,10 +2,10 @@ const { Client } = require('pg');
 
 async function listDbs() {
   const client = new Client({
-    host: 'db.niklo.co',
+    host: 'db.YOCAR.co',
     port: 5432,
     user: 'postgres',
-    password: 'niklo_postgres_password',
+    password: 'YOCAR_postgres_password',
     database: 'postgres'
   });
   await client.connect();
@@ -16,10 +16,10 @@ async function listDbs() {
   for (const db of dbs.rows.map(r => r.datname)) {
     try {
       const dbClient = new Client({
-        host: 'db.niklo.co',
+        host: 'db.YOCAR.co',
         port: 5432,
         user: 'postgres',
-        password: 'niklo_postgres_password',
+        password: 'YOCAR_postgres_password',
         database: db
       });
       await dbClient.connect();
