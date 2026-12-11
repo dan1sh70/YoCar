@@ -93,7 +93,7 @@ export default function PartnersPage() {
             Service Partners Directory <Building2 className="w-6 h-6 text-blue-600" />
           </h1>
           <p className="text-sm text-slate-500 mt-0.5">
-            Active verified vendors across all Niklo verticals and commercial settlement accounts.
+            Active verified vendors across all YOCAR verticals and commercial settlement accounts.
           </p>
         </div>
       </div>
