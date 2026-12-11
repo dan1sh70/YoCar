@@ -1,5 +1,5 @@
 -- Database Schema Updates for Bookings & Offers
--- Apply this against the `niklo_booking` and `niklo_payment` databases if `synchronize: true` is not enabled.
+-- Apply this against the `YOCAR_booking` and `YOCAR_payment` databases if `synchronize: true` is not enabled.
 
 -- 1. Updates to bookings table
 ALTER TABLE bookings
