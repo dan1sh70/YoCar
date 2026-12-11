@@ -36,7 +36,7 @@ export class PayoutsAdminController {
       }
     } catch {}
 
-    // 2. Query persistent PostgreSQL payouts table in niklo_db
+    // 2. Query persistent PostgreSQL payouts table in YOCAR_db
     try {
       const allDbPayouts = await this.payoutsService.findAll();
       let filtered = allDbPayouts;
