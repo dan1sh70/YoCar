@@ -228,7 +228,7 @@ export default function DashboardPage() {
           Good Morning, {adminName}! <span className="text-xl">☀️</span>
         </h1>
         <p className="text-xs text-slate-400 font-medium mt-0.5">
-          Here's what's happening with Niklo today.
+          Here's what's happening with YOCAR today.
         </p>
       </div>
 
