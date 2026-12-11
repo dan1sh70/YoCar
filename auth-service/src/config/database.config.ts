@@ -6,7 +6,7 @@ export default registerAs('database', () => ({
   port: parseInt(process.env.DB_PORT ?? '5432', 10),
   username: process.env.DB_USERNAME || 'postgres',
   password: process.env.DB_PASSWORD || 'postgres',
-  database: process.env.DB_NAME || 'niklo_auth',
+  database: process.env.DB_NAME || 'YOCAR_auth',
   entities: [__dirname + '/../**/*.entity{.ts,.js}'],
   synchronize: process.env.DB_SYNCHRONIZE !== 'false', // Default to true since there are no migrations
 }));
