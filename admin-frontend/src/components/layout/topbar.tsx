@@ -115,7 +115,7 @@ export function Topbar() {
       await apiClient.post('/auth/logout');
     } catch {}
     localStorage.removeItem('admin_access_token');
-    localStorage.removeItem('niklo_token');
+    localStorage.removeItem('YOCAR_token');
     document.cookie = 'admin_token=; path=/; max-age=0;';
     router.push('/login');
   };
@@ -383,7 +383,7 @@ export function Topbar() {
             <div className="absolute right-0 mt-2 w-56 bg-white rounded-xl shadow-xl border border-slate-100 p-1.5 z-50">
               <div className="px-3 py-2 border-b border-slate-100 mb-1">
                 <div className="text-xs font-bold text-slate-900">{adminName}</div>
-                <div className="text-[11px] text-slate-400 truncate">{profile?.email || 'admin@niklo.com'}</div>
+                <div className="text-[11px] text-slate-400 truncate">{profile?.email || 'admin@YOCAR.com'}</div>
               </div>
 
               <Link
