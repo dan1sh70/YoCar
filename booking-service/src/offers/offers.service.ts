@@ -18,7 +18,7 @@ export class OffersService implements OnApplicationBootstrap {
 
       const defaultCoupons = [
         this.couponRepo.create({
-          code: 'NIKLOBUS',
+          code: 'YOCARBUS',
           title: 'Flat 15% OFF on Bus Bookings',
           description: 'Save up to ₹200 on intercity bus bookings',
           discount_type: 'PERCENTAGE',
@@ -29,7 +29,7 @@ export class OffersService implements OnApplicationBootstrap {
           valid_until: validUntil,
         }),
         this.couponRepo.create({
-          code: 'STAYNIKLO',
+          code: 'STAYYOCAR',
           title: 'Flat ₹500 OFF on Luxury Hotels',
           description: 'Flat ₹500 discount on hotel stays above ₹2000',
           discount_type: 'FLAT',
@@ -39,7 +39,7 @@ export class OffersService implements OnApplicationBootstrap {
           valid_until: validUntil,
         }),
         this.couponRepo.create({
-          code: 'NIKLOFLY',
+          code: 'YOCARFLY',
           title: 'Flat 10% OFF on Packages',
           description: 'Enjoy 10% discount on holiday packages',
           discount_type: 'PERCENTAGE',
