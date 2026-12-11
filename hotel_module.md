@@ -1,6 +1,6 @@
 # 🏨 Hotel Module — Backend API Documentation
 > **For:** Backend Developer  
-> **App:** Niklo Travel (Flutter)  
+> **App:** YOCAR Travel (Flutter)  
 > **Purpose:** This document describes every screen in the Hotel Booking module, what data it needs, and the exact API contracts required to replace the current mock data.
 
 ---
@@ -75,12 +75,12 @@ This is the central object used across List, Details, Reviews, Photos, Rules scr
   "id": "hotel_001",
   "hotelName": "The Lalit Great Eastern Kolkata",
   "badgeText": "Bestseller",
-  "imagePath": "https://cdn.niklo.com/hotels/h_1.jpg",
+  "imagePath": "https://cdn.YOCAR.com/hotels/h_1.jpg",
   "galleryImages": [
-    "https://cdn.niklo.com/hotels/h_1.jpg",
-    "https://cdn.niklo.com/hotels/h_2.jpg",
-    "https://cdn.niklo.com/hotels/h_3.jpg",
-    "https://cdn.niklo.com/hotels/h_4.jpg"
+    "https://cdn.YOCAR.com/hotels/h_1.jpg",
+    "https://cdn.YOCAR.com/hotels/h_2.jpg",
+    "https://cdn.YOCAR.com/hotels/h_3.jpg",
+    "https://cdn.YOCAR.com/hotels/h_4.jpg"
   ],
   "distanceText": "1.2 km from city center",
   "ratingValue": 4.6,
@@ -104,8 +104,8 @@ This is the central object used across List, Details, Reviews, Photos, Rules scr
     { "name": "Gym", "icon": "gym" }
   ],
   "nearbyPlaces": [
-    { "name": "Victoria Memorial", "distance": "1.8 km", "imagePath": "https://cdn.niklo.com/places/victoria.jpg" },
-    { "name": "Park Street", "distance": "2.2 km", "imagePath": "https://cdn.niklo.com/places/park_street.jpg" }
+    { "name": "Victoria Memorial", "distance": "1.8 km", "imagePath": "https://cdn.YOCAR.com/places/victoria.jpg" },
+    { "name": "Park Street", "distance": "2.2 km", "imagePath": "https://cdn.YOCAR.com/places/park_street.jpg" }
   ],
   "features": [
     {
@@ -141,8 +141,8 @@ Used inside Hotel Details and Room Details screens.
   "size": "192 sq.ft",
   "imageCount": 9,
   "images": [
-    "https://cdn.niklo.com/rooms/triple_1.jpg",
-    "https://cdn.niklo.com/rooms/triple_2.jpg"
+    "https://cdn.YOCAR.com/rooms/triple_1.jpg",
+    "https://cdn.YOCAR.com/rooms/triple_2.jpg"
   ],
   "mealPlan": "Room Only",
   "mealPlanDesc": "No meals included",
@@ -278,13 +278,13 @@ GET /api/v1/hotels/popular-destinations
       "id": "dest_001",
       "name": "Delhi",
       "label": "Explore",
-      "imagePath": "https://cdn.niklo.com/destinations/delhi.jpg"
+      "imagePath": "https://cdn.YOCAR.com/destinations/delhi.jpg"
     },
     {
       "id": "dest_002",
       "name": "Mumbai",
       "label": "Explore",
-      "imagePath": "https://cdn.niklo.com/destinations/mumbai.jpg"
+      "imagePath": "https://cdn.YOCAR.com/destinations/mumbai.jpg"
     }
   ]
 }
@@ -305,17 +305,17 @@ GET /api/v1/hotels/stay-types
     {
       "id": "type_001",
       "label": "Beach",
-      "imagePath": "https://cdn.niklo.com/stay_types/beach.jpg"
+      "imagePath": "https://cdn.YOCAR.com/stay_types/beach.jpg"
     },
     {
       "id": "type_002",
       "label": "Hill Station",
-      "imagePath": "https://cdn.niklo.com/stay_types/hills.jpg"
+      "imagePath": "https://cdn.YOCAR.com/stay_types/hills.jpg"
     },
     {
       "id": "type_003",
       "label": "Business",
-      "imagePath": "https://cdn.niklo.com/stay_types/business.jpg"
+      "imagePath": "https://cdn.YOCAR.com/stay_types/business.jpg"
     }
   ]
 }
@@ -348,7 +348,7 @@ GET /api/v1/hotels/promotions/active
     "title": "Exclusive Members Offer",
     "description": "Save up to 30% on select hotels this weekend!",
     "cta": "Grab Deal",
-    "imagePath": "https://cdn.niklo.com/promos/exclusive_banner.jpg",
+    "imagePath": "https://cdn.YOCAR.com/promos/exclusive_banner.jpg",
     "expiresAt": "2025-12-31T23:59:59Z"
   }
 }
@@ -487,10 +487,10 @@ POST /api/v1/hotels/search
       "id": "hotel_001",
       "hotelName": "The Lalit Great Eastern Kolkata",
       "badgeText": "Bestseller",
-      "imagePath": "https://cdn.niklo.com/hotels/h_1.jpg",
+      "imagePath": "https://cdn.YOCAR.com/hotels/h_1.jpg",
       "galleryImages": [
-        "https://cdn.niklo.com/hotels/h_1.jpg",
-        "https://cdn.niklo.com/hotels/h_2.jpg"
+        "https://cdn.YOCAR.com/hotels/h_1.jpg",
+        "https://cdn.YOCAR.com/hotels/h_2.jpg"
       ],
       "distanceText": "1.2 km from city center",
       "ratingValue": 4.6,
@@ -613,7 +613,7 @@ GET /api/v1/hotels/{hotelId}
   "id": "hotel_001",
   "hotelName": "The Lalit Great Eastern Kolkata",
   "badgeText": "Bestseller",
-  "imagePath": "https://cdn.niklo.com/hotels/h_1.jpg",
+  "imagePath": "https://cdn.YOCAR.com/hotels/h_1.jpg",
   "galleryImages": ["..."],
   "distanceText": "1.2 km from city center",
   "ratingValue": 4.6,
@@ -649,7 +649,7 @@ GET /api/v1/hotels/{hotelId}
       "guestCount": "3 guests",
       "size": "192 sq.ft",
       "imageCount": 9,
-      "images": ["https://cdn.niklo.com/rooms/triple_1.jpg"],
+      "images": ["https://cdn.YOCAR.com/rooms/triple_1.jpg"],
       "mealPlan": "Room Only",
       "mealPlanDesc": "No meals included",
       "price": 6500,
@@ -878,8 +878,8 @@ GET /api/v1/hotels/{hotelId}/photos?page={page}&limit={limit}
   "page": 1,
   "limit": 30,
   "photos": [
-    "https://cdn.niklo.com/hotels/h_1/guest_photo_1.jpg",
-    "https://cdn.niklo.com/hotels/h_1/guest_photo_2.jpg"
+    "https://cdn.YOCAR.com/hotels/h_1/guest_photo_1.jpg",
+    "https://cdn.YOCAR.com/hotels/h_1/guest_photo_2.jpg"
   ]
 }
 ```
@@ -1117,7 +1117,7 @@ GET /api/v1/users/{userId}/recent-searches?type=hotel&limit=5
 ## Additional Notes for Backend Developer
 
 ### Image URLs
-All `imagePath` and `galleryImages` fields should be **full absolute CDN URLs** (e.g., `https://cdn.niklo.com/...`). The app currently uses local `assets/` paths — these will be replaced by network images once API is integrated.
+All `imagePath` and `galleryImages` fields should be **full absolute CDN URLs** (e.g., `https://cdn.YOCAR.com/...`). The app currently uses local `assets/` paths — these will be replaced by network images once API is integrated.
 
 ### Pricing & Currency
 - All prices are in **Indian Rupees (INR)**.
@@ -1161,5 +1161,5 @@ Use consistent pagination across all list endpoints:
 
 ---
 
-*Document generated from source code analysis of the Niklo Travel Flutter app — Hotel Booking Module.*  
+*Document generated from source code analysis of the YOCAR Travel Flutter app — Hotel Booking Module.*  
 *Last updated: June 2026*
