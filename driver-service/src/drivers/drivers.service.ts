@@ -50,7 +50,7 @@ export class DriversService implements OnApplicationBootstrap {
       await this.kycRepo.save({
         driver_id: driver.id,
         document_type: 'Driving License',
-        document_url: 'https://cdn.niklo.com/kyc/license.pdf',
+        document_url: 'https://cdn.YOCAR.com/kyc/license.pdf',
         status: KycStatus.APPROVED,
       });
 
@@ -130,7 +130,7 @@ export class DriversService implements OnApplicationBootstrap {
     const driver = await this.resolveDriver(driverIdentifier);
     if (!driver) throw new NotFoundException('Driver not found');
 
-    const documentUrl = `https://storage.niklotravel.com/kyc/${driver.id}/${Date.now()}-${file.originalname || 'document.jpg'}`;
+    const documentUrl = `https://storage.YOCARtravel.com/kyc/${driver.id}/${Date.now()}-${file.originalname || 'document.jpg'}`;
 
     const kycDoc = this.kycRepo.create({
       driver_id: driver.id,
