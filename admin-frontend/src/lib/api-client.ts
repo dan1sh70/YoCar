@@ -14,7 +14,7 @@ const resolveBaseUrl = () => {
     const bff = process.env.NEXT_PUBLIC_ADMIN_BFF_URL.replace(/\/+$/, '');
     return bff.endsWith('/admin') ? bff : `${bff}/admin`;
   }
-  return 'https://backendadmin.niklo.co/api/v1/admin';
+  return 'https://backendadmin.YOCAR.co/api/v1/admin';
 };
 
 export const apiClient = axios.create({
@@ -55,7 +55,7 @@ apiClient.interceptors.request.use((config) => {
       token = decodeURIComponent(cookieMatch[1]);
     }
     if (!token) {
-      token = localStorage.getItem('admin_access_token') || localStorage.getItem('niklo_token') || '';
+      token = localStorage.getItem('admin_access_token') || localStorage.getItem('YOCAR_token') || '';
     }
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
