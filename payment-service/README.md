@@ -1,6 +1,6 @@
-# Niklo Payment Microservice
+# YOCAR Payment Microservice
 
-This is the Payment Management Microservice for the Niklo Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
+This is the Payment Management Microservice for the YOCAR Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
-DB_NAME=niklo_payment
+DB_NAME=YOCAR_payment
 
 # JWT configuration (same secret as auth-service)
 JWT_SECRET=super-secret-jwt-key
@@ -101,7 +101,7 @@ Handled events:
 
 ## Postman Collection
 
-Import `Niklo_Payment_Service.postman_collection.json` from the project root into Postman to test all endpoints.
+Import `YOCAR_Payment_Service.postman_collection.json` from the project root into Postman to test all endpoints.
 
 ## Tech Stack
 - NestJS (TypeScript)
