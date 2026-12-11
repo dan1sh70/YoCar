@@ -5,8 +5,8 @@ export function generateUnifiedOpenApiSpec(workspacePath: string): any {
   const spec: any = {
     openapi: '3.0.0',
     info: {
-      title: 'Niklo Unified API Stack',
-      description: 'Unified Swagger API Explorer for all Niklo microservices.',
+      title: 'YOCAR Unified API Stack',
+      description: 'Unified Swagger API Explorer for all YOCAR microservices.',
       version: '1.0.0',
     },
     servers: [
