@@ -1,4 +1,4 @@
-﻿/* eslint-disable @typescript-eslint/no-explicit-any */
+/* eslint-disable @typescript-eslint/no-explicit-any */
 'use client';
 
 import React, { useState } from 'react';
@@ -167,7 +167,7 @@ export default function AdventureSettlementsPage() {
           <div className="text-2xl font-black text-cyan-600 mt-1">
             ₹{activeBatch?.platformCommission?.toLocaleString('en-IN') || '48,500'}
           </div>
-          <div className="text-[11px] text-cyan-700 mt-0.5">Niklo commission retained</div>
+          <div className="text-[11px] text-cyan-700 mt-0.5">YOCAR commission retained</div>
         </div>
 
         <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
