@@ -29,7 +29,7 @@ export class UsersService {
         secretAccessKey: this.configService.get<string>('AWS_SECRET_ACCESS_KEY', ''),
       },
     });
-    this.s3BucketName = this.configService.get<string>('AWS_S3_BUCKET_NAME', 'niklo-avatars-bucket');
+    this.s3BucketName = this.configService.get<string>('AWS_S3_BUCKET_NAME', 'YOCAR-avatars-bucket');
   }
 
   private async getOrCreateUser(jwtUser: any) {
