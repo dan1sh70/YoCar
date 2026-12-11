@@ -86,7 +86,7 @@ export function Sidebar({ className }: { className?: string }) {
       <div className="h-20 flex flex-col justify-center px-6 border-b border-slate-100/80">
         <Link href="/" className="flex items-center gap-2">
           <div className="flex items-center gap-1.5">
-            <span className="font-black text-2xl tracking-tight text-[#0066FF]">Niklo</span>
+            <span className="font-black text-2xl tracking-tight text-[#0066FF]">YOCAR</span>
             <Send className="w-4 h-4 text-[#0066FF] fill-[#0066FF] -rotate-45" />
           </div>
         </Link>
@@ -977,7 +977,7 @@ export function Sidebar({ className }: { className?: string }) {
         <div className="relative rounded-2xl overflow-hidden p-4 text-white bg-gradient-to-br from-[#0066FF] to-[#0052cc] shadow-sm flex flex-col justify-between min-h-[95px]">
           <div className="relative z-10">
             <div className="flex items-center gap-1.5 mb-0.5">
-              <span className="font-black text-xl tracking-tight">Niklo</span>
+              <span className="font-black text-xl tracking-tight">YOCAR</span>
               <Send className="w-3.5 h-3.5 -rotate-45 fill-white text-white" />
             </div>
             <p className="text-[11px] text-blue-100/90 font-medium">
