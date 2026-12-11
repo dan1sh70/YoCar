@@ -39,16 +39,16 @@ async function bootstrap() {
     });
   }
 
-  const existingAdmin = await adminsService.findByEmail('admin@niklo.com');
+  const existingAdmin = await adminsService.findByEmail('admin@YOCAR.com');
   if (!existingAdmin) {
     const password_hash = await bcrypt.hash('Admin@123!', 10);
     await adminsService.createAdmin({
-      email: 'admin@niklo.com',
+      email: 'admin@YOCAR.com',
       name: 'Super Admin',
       password_hash,
       role_id: superAdminRole.id,
     });
-    console.log('Created default Super Admin (admin@niklo.com / Admin@123!)');
+    console.log('Created default Super Admin (admin@YOCAR.com / Admin@123!)');
   }
 
   const port = process.env.PORT ?? 3008;
