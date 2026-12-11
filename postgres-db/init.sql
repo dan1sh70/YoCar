@@ -1,71 +1,71 @@
 -- Create database users
-CREATE USER niklo_auth WITH PASSWORD 'niklo_auth_password';
-CREATE USER niklo_bus WITH PASSWORD 'niklo_bus_password';
-CREATE USER niklo_payment WITH PASSWORD 'niklo_payment_password';
-CREATE USER niklo_hotel WITH PASSWORD 'niklo_hotel_password';
-CREATE USER niklo_user WITH PASSWORD 'niklo_user_password';
-CREATE USER niklo_ride WITH PASSWORD 'niklo_ride_password';
-CREATE USER niklo_driver WITH PASSWORD 'niklo_driver_password';
-CREATE USER niklo_package WITH PASSWORD 'niklo_package_password';
-CREATE USER niklo_adventure WITH PASSWORD 'niklo_adventure_password';
-CREATE USER niklo_notification WITH PASSWORD 'niklo_notification_password';
-CREATE USER niklo_booking WITH PASSWORD 'niklo_booking_password';
+CREATE USER YOCAR_auth WITH PASSWORD 'YOCAR_auth_password';
+CREATE USER YOCAR_bus WITH PASSWORD 'YOCAR_bus_password';
+CREATE USER YOCAR_payment WITH PASSWORD 'YOCAR_payment_password';
+CREATE USER YOCAR_hotel WITH PASSWORD 'YOCAR_hotel_password';
+CREATE USER YOCAR_user WITH PASSWORD 'YOCAR_user_password';
+CREATE USER YOCAR_ride WITH PASSWORD 'YOCAR_ride_password';
+CREATE USER YOCAR_driver WITH PASSWORD 'YOCAR_driver_password';
+CREATE USER YOCAR_package WITH PASSWORD 'YOCAR_package_password';
+CREATE USER YOCAR_adventure WITH PASSWORD 'YOCAR_adventure_password';
+CREATE USER YOCAR_notification WITH PASSWORD 'YOCAR_notification_password';
+CREATE USER YOCAR_booking WITH PASSWORD 'YOCAR_booking_password';
 
 -- Create databases with owner privileges
-CREATE DATABASE niklo_auth OWNER niklo_auth;
-CREATE DATABASE niklo_bus OWNER niklo_bus;
-CREATE DATABASE niklo_payment OWNER niklo_payment;
-CREATE DATABASE niklo_hotel OWNER niklo_hotel;
-CREATE DATABASE niklo_user OWNER niklo_user;
-CREATE DATABASE niklo_ride OWNER niklo_ride;
-CREATE DATABASE niklo_driver OWNER niklo_driver;
-CREATE DATABASE niklo_package OWNER niklo_package;
-CREATE DATABASE niklo_adventure OWNER niklo_adventure;
-CREATE DATABASE niklo_notification OWNER niklo_notification;
-CREATE DATABASE niklo_booking OWNER niklo_booking;
+CREATE DATABASE YOCAR_auth OWNER YOCAR_auth;
+CREATE DATABASE YOCAR_bus OWNER YOCAR_bus;
+CREATE DATABASE YOCAR_payment OWNER YOCAR_payment;
+CREATE DATABASE YOCAR_hotel OWNER YOCAR_hotel;
+CREATE DATABASE YOCAR_user OWNER YOCAR_user;
+CREATE DATABASE YOCAR_ride OWNER YOCAR_ride;
+CREATE DATABASE YOCAR_driver OWNER YOCAR_driver;
+CREATE DATABASE YOCAR_package OWNER YOCAR_package;
+CREATE DATABASE YOCAR_adventure OWNER YOCAR_adventure;
+CREATE DATABASE YOCAR_notification OWNER YOCAR_notification;
+CREATE DATABASE YOCAR_booking OWNER YOCAR_booking;
 
 -- Enable core extensions on databases
-\c niklo_auth;
+\c YOCAR_auth;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_bus;
+\c YOCAR_bus;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_payment;
+\c YOCAR_payment;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_hotel;
+\c YOCAR_hotel;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_user;
+\c YOCAR_user;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_ride;
+\c YOCAR_ride;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 CREATE EXTENSION IF NOT EXISTS postgis;
 
-\c niklo_driver;
+\c YOCAR_driver;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_package;
+\c YOCAR_package;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_adventure;
+\c YOCAR_adventure;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_notification;
+\c YOCAR_notification;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
-\c niklo_booking;
+\c YOCAR_booking;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
