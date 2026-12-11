@@ -8,10 +8,10 @@ const testToken = jwt.sign(
     { expiresIn: '30d' }
 );
 
-const collectionPath = path.join(__dirname, 'Niklo_Booking_Service.postman_collection.json');
+const collectionPath = path.join(__dirname, 'YOCAR_Booking_Service.postman_collection.json');
 let data = {
     info: {
-        name: "Niklo Booking Service",
+        name: "YOCAR Booking Service",
         schema: "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
     },
     variable: [
@@ -124,4 +124,4 @@ data.item.push(createFolder('Bookings', [
 ]));
 
 fs.writeFileSync(collectionPath, JSON.stringify(data, null, 4));
-console.log('Successfully regenerated Niklo_Booking_Service.postman_collection.json!');
+console.log('Successfully regenerated YOCAR_Booking_Service.postman_collection.json!');
