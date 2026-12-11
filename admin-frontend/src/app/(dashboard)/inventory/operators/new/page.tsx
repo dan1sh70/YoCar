@@ -20,7 +20,7 @@ export default function NewOperatorPage() {
     contact_phone: '',
     contact_email: '',
     gst_number: '',
-    logo_url: 'https://cdn.niklo.com/operators/default.png',
+    logo_url: 'https://cdn.YOCAR.com/operators/default.png',
     is_active: true,
   });
 
