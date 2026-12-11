@@ -1,6 +1,6 @@
-# Niklo Notification Microservice
+# YOCAR Notification Microservice
 
-This is the Notification Management Microservice for the Niklo Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
+This is the Notification Management Microservice for the YOCAR Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
-DB_NAME=niklo_notification
+DB_NAME=YOCAR_notification
 ```
 
 ## Installation
@@ -80,7 +80,7 @@ The Notification service endpoints are versioned under `/api/v1/notifications`.
 - **Endpoint**: `DELETE /api/v1/notifications/:id`
 
 ## Postman Collection
-A Postman collection is included in the project root: `Niklo_Notification_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
+A Postman collection is included in the project root: `YOCAR_Notification_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
 
 ## Tech Stack
 - NestJS (TypeScript)
