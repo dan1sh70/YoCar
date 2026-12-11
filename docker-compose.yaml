@@ -19,9 +19,9 @@ services:
       - '80'
     labels:
       - traefik.enable=true
-      - traefik.http.routers.nginx.rule=Host(`nginx.niklo.co`) || Host(`irtucumwj9akelon0k4iyatv.187.127.157.13.sslip.io`)
+      - traefik.http.routers.nginx.rule=Host(`nginx.YOCAR.co`) || Host(`irtucumwj9akelon0k4iyatv.187.127.157.13.sslip.io`)
       - traefik.http.services.nginx.loadbalancer.server.port=80
-    image: ghcr.io/dan1sh70/niklo-nginx:latest
+    image: ghcr.io/dan1sh70/YOCAR-nginx:latest
     pull_policy: always
   auth-service:
     environment:
@@ -29,10 +29,10 @@ services:
       PORT: 3001
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_auth
-      DB_USER: niklo_auth
-      DB_PASSWORD: niklo_auth_password
-      DB_NAME: niklo_auth
+      DB_USERNAME: YOCAR_auth
+      DB_USER: YOCAR_auth
+      DB_PASSWORD: YOCAR_auth_password
+      DB_NAME: YOCAR_auth
       REDIS_HOST: redis
       REDIS_PORT: 6379
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
@@ -45,13 +45,13 @@ services:
       TWILIO_PHONE_NUMBER: ${TWILIO_PHONE_NUMBER:-}
       MSG91_AUTH_KEY: ${MSG91_AUTH_KEY:-}
       MSG91_TEMPLATE_ID: ${MSG91_TEMPLATE_ID:-}
-      MSG91_SENDER_ID: ${MSG91_SENDER_ID:-NIKLOO}
+      MSG91_SENDER_ID: ${MSG91_SENDER_ID:-YOCARO}
     depends_on:
       - postgres-db
       - redis
     expose:
       - '3001'
-    image: ghcr.io/dan1sh70/niklo-auth-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-auth-service:latest
     pull_policy: always
   bus-service:
     environment:
@@ -59,16 +59,16 @@ services:
       PORT: 3003
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_bus
-      DB_USER: niklo_bus
-      DB_PASSWORD: niklo_bus_password
-      DB_NAME: niklo_bus
+      DB_USERNAME: YOCAR_bus
+      DB_USER: YOCAR_bus
+      DB_PASSWORD: YOCAR_bus_password
+      DB_NAME: YOCAR_bus
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
     depends_on:
       - postgres-db
     expose:
       - '3003'
-    image: ghcr.io/dan1sh70/niklo-bus-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-bus-service:latest
     pull_policy: always
   payment-service:
     environment:
@@ -76,10 +76,10 @@ services:
       PORT: 3007
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_payment
-      DB_USER: niklo_payment
-      DB_PASSWORD: niklo_payment_password
-      DB_NAME: niklo_payment
+      DB_USERNAME: YOCAR_payment
+      DB_USER: YOCAR_payment
+      DB_PASSWORD: YOCAR_payment_password
+      DB_NAME: YOCAR_payment
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
       RAZORPAY_KEY_ID: ${RAZORPAY_KEY_ID:-replace-me}
       RAZORPAY_KEY_SECRET: ${RAZORPAY_KEY_SECRET:-replace-me}
@@ -88,7 +88,7 @@ services:
       - postgres-db
     expose:
       - '3007'
-    image: ghcr.io/dan1sh70/niklo-payment-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-payment-service:latest
     pull_policy: always
   hotel-service:
     environment:
@@ -96,16 +96,16 @@ services:
       PORT: 3004
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_hotel
-      DB_USER: niklo_hotel
-      DB_PASSWORD: niklo_hotel_password
-      DB_NAME: niklo_hotel
+      DB_USERNAME: YOCAR_hotel
+      DB_USER: YOCAR_hotel
+      DB_PASSWORD: YOCAR_hotel_password
+      DB_NAME: YOCAR_hotel
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
     depends_on:
       - postgres-db
     expose:
       - '3004'
-    image: ghcr.io/dan1sh70/niklo-hotel-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-hotel-service:latest
     pull_policy: always
   user-service:
     environment:
@@ -113,10 +113,10 @@ services:
       PORT: 3002
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_user
-      DB_USER: niklo_user
-      DB_PASSWORD: niklo_user_password
-      DB_NAME: niklo_user
+      DB_USERNAME: YOCAR_user
+      DB_USER: YOCAR_user
+      DB_PASSWORD: YOCAR_user_password
+      DB_NAME: YOCAR_user
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
       TWILIO_ACCOUNT_SID: ${TWILIO_ACCOUNT_SID}
       TWILIO_AUTH_TOKEN: ${TWILIO_AUTH_TOKEN}
@@ -125,7 +125,7 @@ services:
       - postgres-db
     expose:
       - '3002'
-    image: ghcr.io/dan1sh70/niklo-user-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-user-service:latest
     pull_policy: always
   ride-service:
     environment:
@@ -133,10 +133,10 @@ services:
       PORT: 3005
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_ride
-      DB_USER: niklo_ride
-      DB_PASSWORD: niklo_ride_password
-      DB_NAME: niklo_ride
+      DB_USERNAME: YOCAR_ride
+      DB_USER: YOCAR_ride
+      DB_PASSWORD: YOCAR_ride_password
+      DB_NAME: YOCAR_ride
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
       REDIS_HOST: redis
       REDIS_PORT: 6379
@@ -145,7 +145,7 @@ services:
       - redis
     expose:
       - '3005'
-    image: ghcr.io/dan1sh70/niklo-ride-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-ride-service:latest
     pull_policy: always
   driver-service:
     environment:
@@ -153,16 +153,16 @@ services:
       PORT: 3011
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_driver
-      DB_USER: niklo_driver
-      DB_PASSWORD: niklo_driver_password
-      DB_NAME: niklo_driver
+      DB_USERNAME: YOCAR_driver
+      DB_USER: YOCAR_driver
+      DB_PASSWORD: YOCAR_driver_password
+      DB_NAME: YOCAR_driver
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
     depends_on:
       - postgres-db
     expose:
       - '3011'
-    image: ghcr.io/dan1sh70/niklo-driver-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-driver-service:latest
     pull_policy: always
   package-service:
     environment:
@@ -170,16 +170,16 @@ services:
       PORT: 3012
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_package
-      DB_USER: niklo_package
-      DB_PASSWORD: niklo_package_password
-      DB_NAME: niklo_package
+      DB_USERNAME: YOCAR_package
+      DB_USER: YOCAR_package
+      DB_PASSWORD: YOCAR_package_password
+      DB_NAME: YOCAR_package
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
     depends_on:
       - postgres-db
     expose:
       - '3012'
-    image: ghcr.io/dan1sh70/niklo-package-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-package-service:latest
     pull_policy: always
   adventure-service:
     environment:
@@ -187,16 +187,16 @@ services:
       PORT: 3013
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_adventure
-      DB_USER: niklo_adventure
-      DB_PASSWORD: niklo_adventure_password
-      DB_NAME: niklo_adventure
+      DB_USERNAME: YOCAR_adventure
+      DB_USER: YOCAR_adventure
+      DB_PASSWORD: YOCAR_adventure_password
+      DB_NAME: YOCAR_adventure
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
     depends_on:
       - postgres-db
     expose:
       - '3013'
-    image: ghcr.io/dan1sh70/niklo-adventure-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-adventure-service:latest
     pull_policy: always
   notification-service:
     environment:
@@ -204,16 +204,16 @@ services:
       PORT: 3009
       DB_HOST: postgres-db
       DB_PORT: 5432
-      DB_USERNAME: niklo_notification
-      DB_USER: niklo_notification
-      DB_PASSWORD: niklo_notification_password
-      DB_NAME: niklo_notification
+      DB_USERNAME: YOCAR_notification
+      DB_USER: YOCAR_notification
+      DB_PASSWORD: YOCAR_notification_password
+      DB_NAME: YOCAR_notification
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
     depends_on:
       - postgres-db
     expose:
       - '3009'
-    image: ghcr.io/dan1sh70/niklo-notification-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-notification-service:latest
     pull_policy: always
   booking-service:
     environment:
@@ -223,7 +223,7 @@ services:
       DB_PORT: 5432
       DB_USERNAME: postgres
       DB_USER: postgres
-      DB_PASSWORD: niklo_postgres_password
+      DB_PASSWORD: YOCAR_postgres_password
       DB_NAME: postgres
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
       REDIS_HOST: redis
@@ -233,7 +233,7 @@ services:
       - redis
     expose:
       - '3014'
-    image: ghcr.io/dan1sh70/niklo-booking-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-booking-service:latest
     pull_policy: always
   ai-planner-service:
     environment:
@@ -243,14 +243,14 @@ services:
       DB_PORT: 5432
       DB_USERNAME: postgres
       DB_USER: postgres
-      DB_PASSWORD: niklo_postgres_password
+      DB_PASSWORD: YOCAR_postgres_password
       DB_NAME: postgres
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
     depends_on:
       - postgres-db
     expose:
       - '3015'
-    image: ghcr.io/dan1sh70/niklo-ai-planner-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-ai-planner-service:latest
     pull_policy: always
   admin-service:
     environment:
@@ -260,7 +260,7 @@ services:
       DB_PORT: 5432
       DB_USERNAME: postgres
       DB_USER: postgres
-      DB_PASSWORD: niklo_postgres_password
+      DB_PASSWORD: YOCAR_postgres_password
       DB_NAME: postgres
       JWT_SECRET: ${JWT_SECRET:-change-me-before-deploy}
       INTERNAL_API_SECRET: ${INTERNAL_API_SECRET:-super-secret-internal-key}
@@ -282,23 +282,23 @@ services:
       - '3008'
     labels:
       - traefik.enable=true
-      - traefik.http.routers.admin-service.rule=Host(`backendadmin.niklo.co`) || Host(`www.backendadmin.niklo.co`)
+      - traefik.http.routers.admin-service.rule=Host(`backendadmin.YOCAR.co`) || Host(`www.backendadmin.YOCAR.co`)
       - traefik.http.services.admin-service.loadbalancer.server.port=3008
-    image: ghcr.io/dan1sh70/niklo-admin-service:latest
+    image: ghcr.io/dan1sh70/YOCAR-admin-service:latest
     pull_policy: always
   admin-frontend:
     environment:
       NODE_ENV: development
       PORT: 3000
       ADMIN_SERVICE_URL: http://admin-service:3008
-      NEXT_PUBLIC_ADMIN_BFF_URL: https://backendadmin.niklo.co/api/v1
+      NEXT_PUBLIC_ADMIN_BFF_URL: https://backendadmin.YOCAR.co/api/v1
     expose:
       - '3000'
     labels:
       - traefik.enable=true
-      - traefik.http.routers.admin-frontend.rule=Host(`admin.niklo.co`) || Host(`www.admin.niklo.co`)
+      - traefik.http.routers.admin-frontend.rule=Host(`admin.YOCAR.co`) || Host(`www.admin.YOCAR.co`)
       - traefik.http.services.admin-frontend.loadbalancer.server.port=3000
-    image: ghcr.io/dan1sh70/niklo-admin-frontend:latest
+    image: ghcr.io/dan1sh70/YOCAR-admin-frontend:latest
     pull_policy: always
   postgres-db:
     ports:
@@ -306,10 +306,10 @@ services:
     environment:
       POSTGRES_DB: postgres
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: niklo_postgres_password
+      POSTGRES_PASSWORD: YOCAR_postgres_password
     volumes:
       - postgres-db-data:/var/lib/postgresql/data
-    image: ghcr.io/dan1sh70/niklo-postgres-db:latest
+    image: ghcr.io/dan1sh70/YOCAR-postgres-db:latest
   redis:
     image: redis:7-alpine
     volumes:
