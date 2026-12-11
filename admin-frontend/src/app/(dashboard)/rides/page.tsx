@@ -195,7 +195,7 @@ export default function RidesPage() {
             </div>
 
             <div className="text-[11px] text-slate-400 z-10 flex items-center justify-between">
-              <span>Telemetry sync channel: WebSocket wss://api.niklo.co/socket.io/</span>
+              <span>Telemetry sync channel: WebSocket wss://api.YOCAR.co/socket.io/</span>
               <span>All systems synchronized</span>
             </div>
           </div>
