@@ -2,10 +2,10 @@ const bcrypt = require('bcrypt');
 const { Client } = require('pg');
 
 const client = new Client({
-  host: 'db.niklo.co',
+  host: 'db.YOCAR.co',
   port: 5432,
   user: 'postgres',
-  password: 'niklo_postgres_password',
+  password: 'YOCAR_postgres_password',
   database: 'postgres'
 });
 
@@ -43,7 +43,7 @@ async function main() {
   const adminPassHash = await bcrypt.hash('Admin@123!', 10);
 
   // Update super admin password
-  await client.query(`UPDATE admin_users SET password_hash = $1 WHERE email = 'admin@niklo.com';`, [adminPassHash]);
+  await client.query(`UPDATE admin_users SET password_hash = $1 WHERE email = 'admin@YOCAR.com';`, [adminPassHash]);
   console.log('Admin password set to Admin@123!');
 
   // Seed Bus Vendor Account (Mahesh Patel / Shree Travels)
@@ -51,7 +51,7 @@ async function main() {
     INSERT INTO admin_users (id, email, name, password_hash, is_active, role_id, created_at, updated_at)
     VALUES (
       'c3333333-4444-5555-6666-777777777777',
-      'busvendor@niklo.com',
+      'busvendor@YOCAR.com',
       'Mahesh Patel',
       $1,
       true,
@@ -60,14 +60,14 @@ async function main() {
     )
     ON CONFLICT (email) DO UPDATE SET name = EXCLUDED.name, role_id = EXCLUDED.role_id, password_hash = EXCLUDED.password_hash;
   `, [passHash]);
-  console.log('Bus Vendor user ready: busvendor@niklo.com / Vendor@123!');
+  console.log('Bus Vendor user ready: busvendor@YOCAR.com / Vendor@123!');
 
   // Seed Hotel Manager Account (Rohan Patel / Sea Adventure & Resort)
   await client.query(`
     INSERT INTO admin_users (id, email, name, password_hash, is_active, role_id, created_at, updated_at)
     VALUES (
       'd4444444-5555-6666-7777-888888888888',
-      'hotelmanager@niklo.com',
+      'hotelmanager@YOCAR.com',
       'Rohan Patel',
       $1,
       true,
@@ -76,7 +76,7 @@ async function main() {
     )
     ON CONFLICT (email) DO UPDATE SET name = EXCLUDED.name, role_id = EXCLUDED.role_id, password_hash = EXCLUDED.password_hash;
   `, [passHash]);
-  console.log('Hotel Manager user ready: hotelmanager@niklo.com / Vendor@123!');
+  console.log('Hotel Manager user ready: hotelmanager@YOCAR.com / Vendor@123!');
 
   const users = await client.query(`
     SELECT a.id, a.email, a.name, r.name as role_name 
