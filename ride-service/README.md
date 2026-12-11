@@ -1,6 +1,6 @@
-# Niklo Ride Microservice
+# YOCAR Ride Microservice
 
-This is the Ride Management Microservice for the Niklo Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
+This is the Ride Management Microservice for the YOCAR Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
-DB_NAME=niklo_ride
+DB_NAME=YOCAR_ride
 ```
 
 ## Installation
@@ -73,7 +73,7 @@ The Ride service endpoints are versioned under `/api/v1/ride`.
 - **Endpoint**: `POST /api/v1/ride/:id/complete`
 
 ## Postman Collection
-A Postman collection is included in the project root: `Niklo_Ride_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
+A Postman collection is included in the project root: `YOCAR_Ride_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
 
 ## Tech Stack
 - NestJS (TypeScript)
