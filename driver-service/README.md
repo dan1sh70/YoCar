@@ -1,6 +1,6 @@
-# Niklo Driver Microservice
+# YOCAR Driver Microservice
 
-This is the Driver Management Microservice for the Niklo Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
+This is the Driver Management Microservice for the YOCAR Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
-DB_NAME=niklo_driver
+DB_NAME=YOCAR_driver
 ```
 
 ## Installation
@@ -63,7 +63,7 @@ The Driver service endpoints are versioned under `/api/v1/driver`.
   {
     "driverId": "uuid",
     "documentType": "LICENSE",
-    "documentUrl": "https://s3.niklo/..."
+    "documentUrl": "https://s3.YOCAR/..."
   }
   ```
 
@@ -74,7 +74,7 @@ The Driver service endpoints are versioned under `/api/v1/driver`.
 - **Endpoint**: `POST /api/v1/driver/:id/payout`
 
 ## Postman Collection
-A Postman collection is included in the project root: `Niklo_Driver_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
+A Postman collection is included in the project root: `YOCAR_Driver_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
 
 ## Tech Stack
 - NestJS (TypeScript)
