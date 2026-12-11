@@ -47,7 +47,7 @@ export class HomeService {
         departureTime: upcomingBooking.departure_time || '20:00',
         status: upcomingBooking.status,
         confirmationLabel: 'Confirmed',
-        qrCodeData: `NIKLO-${upcomingBooking.booking_type || 'BKG'}-${upcomingBooking.id}`,
+        qrCodeData: `YOCAR-${upcomingBooking.booking_type || 'BKG'}-${upcomingBooking.id}`,
       },
     };
   }
