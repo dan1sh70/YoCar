@@ -19,10 +19,10 @@ export class ReferralsService {
 
     // Auto-generate and persist referral code if not already set
     if (!user.referral_code) {
-      const namePrefix = (user.name || 'NIKLO')
+      const namePrefix = (user.name || 'YOCAR')
         .replace(/[^a-zA-Z]/g, '')
         .toUpperCase()
-        .slice(0, 5) || 'NIKLO';
+        .slice(0, 5) || 'YOCAR';
       const suffix = user.phone
         ? user.phone.slice(-4)
         : Math.floor(1000 + Math.random() * 9000).toString();
@@ -32,11 +32,11 @@ export class ReferralsService {
 
     const referralCode = user.referral_code;
     const rewardPerReferral = 100.0;
-    const shareLink = `https://niklotravel.app/join?ref=${referralCode}`;
-    const shareTitle = `Join Niklo Travel & Earn ₹${Math.round(rewardPerReferral)}!`;
+    const shareLink = `https://YOCARtravel.app/join?ref=${referralCode}`;
+    const shareTitle = `Join YOCAR Travel & Earn ₹${Math.round(rewardPerReferral)}!`;
     const shareMessage =
-      `Plan trips, book hotels, buses & adventure experiences on Niklo Travel!\n` +
-      `Use my referral code *${referralCode}* to get ₹${Math.round(rewardPerReferral)} bonus in your Niklo Wallet on your first booking.\n` +
+      `Plan trips, book hotels, buses & adventure experiences on YOCAR Travel!\n` +
+      `Use my referral code *${referralCode}* to get ₹${Math.round(rewardPerReferral)} bonus in your YOCAR Wallet on your first booking.\n` +
       `Download the app: ${shareLink}`;
 
     const referrals = await this.referralRepo.find({
