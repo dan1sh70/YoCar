@@ -1,6 +1,6 @@
-# Niklo User Microservice
+# YOCAR User Microservice
 
-This is the User Management Microservice for the Niklo Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
+This is the User Management Microservice for the YOCAR Multi-Modal Transportation Booking Platform, built with [NestJS](https://nestjs.com/).
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
-DB_NAME=niklo_user
+DB_NAME=YOCAR_user
 ```
 
 ## Installation
@@ -75,7 +75,7 @@ The User service endpoints are versioned under `/api/v1/user`.
   ```
 
 ## Postman Collection
-A Postman collection is included in the project root: `Niklo_User_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
+A Postman collection is included in the project root: `YOCAR_User_Service.postman_collection.json`. Import this file into Postman to easily test all endpoints.
 
 ## Tech Stack
 - NestJS (TypeScript)
