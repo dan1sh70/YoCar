@@ -2,10 +2,10 @@ const { Client } = require('pg');
 
 async function updatePermissions() {
   const client = new Client({
-    host: 'db.niklo.co',
+    host: 'db.YOCAR.co',
     port: 5432,
     user: 'postgres',
-    password: 'niklo_postgres_password',
+    password: 'YOCAR_postgres_password',
     database: 'postgres'
   });
   await client.connect();
