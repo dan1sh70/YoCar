@@ -1,4 +1,4 @@
--- Run on niklo_ride database
+-- Run on YOCAR_ride database
 
 -- Snapshot driver details onto ride row at accept time
 ALTER TABLE rides
