@@ -21,7 +21,7 @@ $SERVICES = @(
 Write-Host "Starting build and push process for $($SERVICES.Length) services..."
 
 foreach ($service in $SERVICES) {
-    $imageName = "$USERNAME/niklo-$($service.Name):latest"
+    $imageName = "$USERNAME/YOCAR-$($service.Name):latest"
     Write-Host "----------------------------------------"
     Write-Host "Building $imageName from context $($service.Context)..."
     
