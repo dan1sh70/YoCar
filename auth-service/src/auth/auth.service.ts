@@ -35,7 +35,7 @@ export class AuthService {
 
     const msg91AuthKey = this.configService.get<string>('MSG91_AUTH_KEY');
     const msg91TemplateId = this.configService.get<string>('MSG91_TEMPLATE_ID');
-    const msg91SenderId = this.configService.get<string>('MSG91_SENDER_ID') || 'NIKLOO';
+    const msg91SenderId = this.configService.get<string>('MSG91_SENDER_ID') || 'YOCARO';
 
     // 1. Prioritize MSG91 for real SMS in India
     if (msg91AuthKey && msg91TemplateId && phone !== '+919999999999') {
@@ -77,14 +77,14 @@ export class AuthService {
           } else {
             // Option B: Twilio Programmable Messaging
             const messagePayload: any = {
-              body: `Your Niklo verification code is: ${otp}`,
+              body: `Your YOCAR verification code is: ${otp}`,
               to: phone,
             };
             if (twilioPhoneNumber) {
               messagePayload.from = twilioPhoneNumber;
             } else {
-              // Use Alphanumeric Sender ID 'NIKLO' if supported by target carrier
-              messagePayload.from = 'NIKLO';
+              // Use Alphanumeric Sender ID 'YOCAR' if supported by target carrier
+              messagePayload.from = 'YOCAR';
             }
             await client.messages.create(messagePayload);
             console.log(`[TWILIO SMS] OTP sent to ${phone}`);
