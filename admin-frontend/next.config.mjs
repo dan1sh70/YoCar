@@ -8,10 +8,10 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   async rewrites() {
-    // Proxy /api/v1/admin to backendadmin.niklo.co (cloud BFF) or local ADMIN_SERVICE_URL if specified
+    // Proxy /api/v1/admin to backendadmin.YOCAR.co (cloud BFF) or local ADMIN_SERVICE_URL if specified
     const targetService =
       process.env.ADMIN_SERVICE_URL ||
-      'https://backendadmin.niklo.co';
+      'https://backendadmin.YOCAR.co';
 
     const targetBase = targetService.replace(/\/+$/, '');
 
